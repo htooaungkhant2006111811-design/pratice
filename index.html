@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⛰️</span>
+        <span>TravelGo</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="tours.html">Tours</a>
+        <a href="hotels.html" class="active">Hotels</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" aria-label="Search">🔍</button>
+        <a href="login.html" class="btn-login">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hotel-hero">
+    <div class="hotel-hero-overlay">
+      <div class="container">
+        <h1>Hotel Booking</h1>
+        <p>Find the perfect stay for your journey.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>&gt;</span>
+          <span>Hotels</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container hotel-main">
+
+    <!-- Search & Filter Bar -->
+    <form class="hotel-search-bar" id="hotel-search-form">
+      <div class="search-field location-field">
+        <label for="location-input" class="sr-only">Location</label>
+        <span class="field-icon">📍</span>
+        <input
+          type="text"
+          id="location-input"
+          placeholder="Location (e.g. Bali, Swiss, Maldives)"
+        />
+      </div>
+
+      <div class="search-divider"></div>
+
+      <div class="search-field date-field">
+        <label for="checkin-input" class="sr-only">Check In</label>
+        <span class="field-icon">📅</span>
+        <input type="date" id="checkin-input" />
+        <span class="date-arrow">→</span>
+        <label for="checkout-input" class="sr-only">Check Out</label>
+        <input type="date" id="checkout-input" />
+      </div>
+
+      <div class="search-divider"></div>
+
+      <div class="search-field guests-field">
+        <label for="hotel-guests" class="sr-only">Guests</label>
+        <span class="field-icon">👥</span>
+        <select id="hotel-guests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-search">Search</button>
+    </form>
+
+    <!-- Hotel Cards List -->
+    <section class="hotel-list" id="hotel-list"></section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-icon">⛰️</span>
+          <span>TravelGo</span>
+        </a>
+        <p class="footer-tagline">Travel More. Live Better.</p>
+      </div>
+      <p class="copyright">© 2026 TravelGo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/hotels.js"></script>
+</body>
+</html>
